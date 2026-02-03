@@ -1,0 +1,89 @@
+.navbar {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 8px 40px;              /* more horizontal space */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08); /* softer shadow */
+  background: #ffffff;
+}
+
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;                        /* better spacing */
+}
+
+.nav-logo p {
+  color: #171717;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.nav-menu {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 45px;                        /* slightly reduced but cleaner */
+  color: #626262;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.nav-menu li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;                         /* better vertical spacing */
+  cursor: pointer;
+}
+
+.nav-menu hr {
+  border: none;
+  width: 80%;
+  height: 3px;
+  border-radius: 10px;
+  background: #ff4141;
+}
+
+.nav-login-cart {
+  display: flex;
+  align-items: center;
+  gap: 40px;                        /* balanced spacing */
+}
+
+.nav-login-cart button {
+  width: 140px;
+  height: 40px;
+  border: 1px solid #7a7a7a;
+  border-radius: 75px;
+  color: #515151;
+  font-size: 16px;
+  font-weight: 500;
+  background: #ffffff;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12); /* subtle button shadow */
+  transition: all 0.3s ease;
+}
+
+.nav-login-cart button:hover {
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.nav-login-cart button:active {
+  background: #f3f3f3;
+}
+
+.nav-cart-count {
+  width: 22px;
+  height: 22px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: -35px;
+  margin-left: -55px;
+  border-radius: 50%;
+  font-size: 14px;
+  background: red;
+  color: white;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25); /* shadow on badge */
+}
